@@ -24,10 +24,3 @@ GSE5281_series_matrix.txt.gz
 
 # Cache folders
 pdb_cache/
-
-# Heavy figure image files
-Publication_Quality_Figures/
-high_res_paper_images/
-*.png
-*.pdf
-*.svg
