@@ -1,0 +1,33 @@
+# Sensitive / Environment files
+*.env
+*.env.txt
+ai.env.txt
+api.env.txt
+
+# Python cache & temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+scratch/
+.pytest_cache/
+
+# Large datasets (>100MB limit on GitHub)
+*.gz
+*.tsv
+*.zip
+*.obo
+human_disease_integrated_full.tsv
+UniProt2Reactome_All_Levels.txt.txt
+9606.protein.links.detailed.v12.0.txt.gz
+GSE112680_series_matrix.txt.gz
+GSE5281_series_matrix.txt.gz
+
+# Cache folders
+pdb_cache/
+
+# Heavy figure image files
+Publication_Quality_Figures/
+high_res_paper_images/
+*.png
+*.pdf
+*.svg

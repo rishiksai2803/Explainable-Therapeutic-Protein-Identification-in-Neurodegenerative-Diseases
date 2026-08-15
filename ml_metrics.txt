@@ -1,0 +1,41 @@
+==================================================================
+PHASE 5: MACHINE LEARNING MODEL EVALUATION SUMMARY
+==================================================================
+
+1. Dataset & Label Distribution
+-------------------------------
+Total Proteins Analyzed: 82
+Proxy Targets Labeled (Class 1): 25 (Top 30% Priority Score)
+Non-Targets Labeled (Class 0): 57
+Composite Priority Threshold (70th percentile): 0.2830
+
+2. Cross-Validation Performance (Stratified 5-Fold)
+--------------------------------------------------
+RANDOM FOREST:
+  - Accuracy:  0.8662
+  - Precision: 0.8700
+  - Recall:    0.6800
+  - F1-Score:  0.7533
+  - ROC-AUC:   0.9459
+
+XGBOOST:
+  - Accuracy:  0.8662
+  - Precision: 0.8933
+  - Recall:    0.6800
+  - F1-Score:  0.7475
+  - ROC-AUC:   0.9188
+
+3. Key Target Prioritization Methodology
+-----------------------------------------
+Proxy targets were defined by a Composite Priority Score combining DisGeNET disease association, 
+local STRING network degree centrality, and case-control expression Log Fold Changes across 
+Alzheimer's (GSE5281), Parkinson's (GSE7621), and ALS (GSE112680). 
+
+Random Forest and XGBoost classifiers were trained to predict this composite potential. 
+Candidates are ranked by their average out-of-fold/full-fit prediction probabilities.
+
+Top 15 prioritized candidates are exported to 'top_predicted_targets.csv'.
+Visual comparison of driver features exported to 'feature_importance.png'.
+
+Generated on: 2026-07-21
+==================================================================

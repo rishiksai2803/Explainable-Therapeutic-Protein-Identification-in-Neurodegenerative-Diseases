@@ -1,0 +1,27 @@
+SEARCH INFORMATION
+==================
+
+Download Date:       7/17/2026, 7:25:53 PM
+
+SEARCH DETAILS
+--------------
+Search Terms:        Parkinson Disease (CUI: C0030567)
+Analysis Type:       DISEASES
+Data Type:           Summary
+Source:              ALL
+Tab:                 GDA
+Total Results:       3602
+
+CUSTOM SCORE CONFIGURATION
+--------------------------
+My Score Active:     No
+
+FILTERS APPLIED
+---------------
+
+
+DISPLAY SETTINGS
+----------------
+Visible Columns:     geneSymbol, geneDescription, numDiseasesAssociatedToGene, numVariantsAssociatedToGene, score, normalized_score, sourceScore, numPMIDsupportingAssociation, numberChemsIncludedInEvidence, numberPmidsWithChemsIncludedInEvidence, numDBSNPsupportingAssociation, yearInitial, yearFinal, EI, geneDSI, geneDPI, genepLI, numCTs
+
+==================
